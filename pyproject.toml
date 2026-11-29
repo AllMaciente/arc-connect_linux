@@ -12,7 +12,12 @@ dependencies = [
     "websockets>=13",
 ]
 
+[project.scripts]
+arcconnect = "daemon:main"
+arcconnect-cli = "cli:main"
+
 [tool.setuptools]
+py-modules = ["daemon", "cli"]
 packages = ["arcconnect_core"]
 
 [tool.uv]
